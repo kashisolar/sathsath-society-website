@@ -1,6 +1,6 @@
-# Sath Sath Society — Website
+# SATH SATH — Website
 
-A responsive bilingual (English/Hindi) static website starter for Sath Sath Society.
+A responsive bilingual (English/Hindi) static website starter for SATH SATH.
 
 ## Files
 - `index.html` — page content and sections
